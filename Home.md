@@ -8,7 +8,7 @@
 ---
 
 ## 📊 Раздел 1: Главная (Дашборд)
-<img width="1405" height="783" alt="image" src="https://github.com/user-attachments/assets/06338613-4c57-4729-817f-cabe7a711709" />
+<img width="1405" height="783" alt="image" src="https://github.com/user-attachments/assets/accb4f5e-ba7b-4a51-920c-e53c74b83aa8" />
 
 ### Что видите:
 - **Левая таблица**: Бронирования на сегодня
@@ -18,7 +18,7 @@
 ### Что делать:
 
 #### Для новых броней:
-<img width="536" height="282" alt="image" src="https://github.com/user-attachments/assets/53267593-8312-4336-b4a1-b1f286e371a6" />
+<img width="536" height="282" alt="image" src="https://github.com/user-attachments/assets/2535693b-9bcc-48f2-a23c-306c43d0286a" />
 
 1. Нажмите **"Бронь сейчас"** для брони на текущее время
 2. Нажмите **"Бронь позже"** для брони на любое время
@@ -39,7 +39,7 @@
 ---
 
 ## 📅 Раздел 2: Бронирования
-<img width="1395" height="766" alt="image" src="https://github.com/user-attachments/assets/4091d3ad-9ed4-4cfd-9a2f-a8afeb672196" />
+<img width="1395" height="766" alt="image" src="https://github.com/user-attachments/assets/06773e3c-4ba9-4830-9da1-dc29c5fdeeb4" />
 
 ### Что делать:
 
@@ -49,7 +49,7 @@
 3. Для сброса: **"Сбросить"**
 
 #### Добавить новую бронь:
-<img width="468" height="301" alt="image" src="https://github.com/user-attachments/assets/e889a071-6607-43d9-aca5-e8d83c509327" />
+<img width="468" height="301" alt="image" src="https://github.com/user-attachments/assets/f7134f47-eab0-40f4-bd7e-624cfc939d01" />
 
 1. Нажмите **"Добавить бронирование"**
 2. Заполните все поля формы:
@@ -69,12 +69,12 @@
 ---
 
 ## 🪑 Раздел 3: Столики
-<img width="1399" height="766" alt="image" src="https://github.com/user-attachments/assets/eccce85b-8f63-4255-be9b-b118618187a2" />
+<img width="1399" height="766" alt="image" src="https://github.com/user-attachments/assets/1d002dcc-2c93-476d-9b11-320a7a11a65c" />
 
 ### Что делать:
 
 #### Добавить новый столик:
-<img width="387" height="170" alt="image" src="https://github.com/user-attachments/assets/4f1f7072-7629-4f2c-839d-e900908e7fc0" />
+<img width="383" height="166" alt="image" src="https://github.com/user-attachments/assets/dec852eb-960d-4c93-9f00-5ad5676c73e1" />
 
 1. Нажмите **"Добавить столик"**
 2. Заполните форму:
@@ -97,7 +97,7 @@
 ---
 
 ## 🗺️ Раздел 4: Зоны
-<img width="1388" height="765" alt="image" src="https://github.com/user-attachments/assets/8c9a777c-0a6d-446d-a8cc-9af723408470" />
+<img width="1408" height="794" alt="image" src="https://github.com/user-attachments/assets/93e727e0-9e42-49fa-8b43-11c89309c339" />
 
 ### Что делать:
 
