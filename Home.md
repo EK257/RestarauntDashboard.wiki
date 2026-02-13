@@ -10,12 +10,10 @@
 ## 📊 Раздел 1: Главная (Дашборд)
 <img width="1405" height="783" alt="image" src="https://github.com/user-attachments/assets/accb4f5e-ba7b-4a51-920c-e53c74b83aa8" />
 
-### Что видите:
 - **Левая таблица**: Бронирования на сегодня
 - **Правая таблица**: Статусы столиков
 - **Индикатор загрузки** вверху: % занятости столиков
 
-### Что делать:
 
 #### Для новых броней:
 <img width="536" height="282" alt="image" src="https://github.com/user-attachments/assets/2535693b-9bcc-48f2-a23c-306c43d0286a" />
@@ -41,7 +39,6 @@
 ## 📅 Раздел 2: Бронирования
 <img width="1395" height="766" alt="image" src="https://github.com/user-attachments/assets/06773e3c-4ba9-4830-9da1-dc29c5fdeeb4" />
 
-### Что делать:
 
 #### Посмотреть брони:
 1. Выберите дату в **"Дата:"**
@@ -71,8 +68,6 @@
 ## 🪑 Раздел 3: Столики
 <img width="1399" height="766" alt="image" src="https://github.com/user-attachments/assets/1d002dcc-2c93-476d-9b11-320a7a11a65c" />
 
-### Что делать:
-
 #### Добавить новый столик:
 <img width="383" height="166" alt="image" src="https://github.com/user-attachments/assets/dec852eb-960d-4c93-9f00-5ad5676c73e1" />
 
@@ -98,8 +93,6 @@
 
 ## 🗺️ Раздел 4: Зоны
 <img width="1408" height="794" alt="image" src="https://github.com/user-attachments/assets/93e727e0-9e42-49fa-8b43-11c89309c339" />
-
-### Что делать:
 
 #### Создать новую зону:
 1. Введите название в поле **"Название зоны"**
